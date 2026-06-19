@@ -50,4 +50,3 @@ Coste total del prototipo físico: **60,54 €**
 - `/proteus/` — Proyecto de simulación en Proteus
 - `/kicad/` — Modelo 3D y esquemático en KiCad
 - `/fotos/` — Imágenes del prototipo físico y capturas de osciloscopio
-- `memoria_tecnica.pdf` — Memoria técnica completa del proyecto
